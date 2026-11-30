@@ -1,0 +1,6 @@
+{
+  "name": "Freightbroker",
+  "description": "Fast, reliable shipping and logistics services worldwide. Air freight, ship freight, railway logistics, and warehousing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
